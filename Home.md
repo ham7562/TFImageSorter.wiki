@@ -1,6 +1,6 @@
 
 ***
-Welcome to the gitTfTest wiki!
+Welcome to the TFImageSorter wiki!
 -------
 # 목차
 * [소개](https://github.com/ham7562/gitTfTest/wiki/%EC%86%8C%EA%B0%9C)
